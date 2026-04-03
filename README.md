@@ -1,46 +1,31 @@
-# 🍏 Bloomberg Terminal Pro: Spatial AAPL Edition
+# 🛸 Bloomberg Terminal: Apple ProView Edition
 
-[![Java](https://img.shields.io/badge/Java-17%2B-orange)](https://www.oracle.com/java/)
-[![Liberty](https://img.shields.io/badge/Open%20Liberty-24.0.0.3-blueviolet)](https://openliberty.io/)
-[![VisionOS](https://img.shields.io/badge/UI-Vision_Pro_Aesthetic-black)](https://www.apple.com/apple-vision-pro/)
+[![Apple Inc](https://img.shields.io/badge/Entity-Apple_Inc-white?logo=apple&logoColor=black)](https://www.apple.com)
+[![History](https://img.shields.io/badge/Legacy-Apple_Computer_Co-blue?logo=retroarch&logoColor=white)](https://en.wikipedia.org/wiki/History_of_Apple_Inc.)
+[![VisionPro](https://img.shields.io/badge/UI-Spatial_Computing-007AFF)](https://www.apple.com/apple-vision-pro/)
 
-A high-density financial dashboard built on **Jakarta EE** and **Open Liberty**, featuring a "Spatial Computing" inspired interface for real-time Apple Inc. (AAPL) market analysis.
+> "The computer is the most remarkable tool that we have ever come up with. It's the equivalent of a bicycle for our minds." — Steve Jobs
 
-## 🚀 Key Features
+## 🍏 Not Just a Computer Company
+This terminal traces the trajectory from the **1976 Apple Computer Company** to the world's leader in consumer electronics and spatial computing.
 
-* **Apple Rising Quote**: Dynamic PrimeFaces visualization mapping historical API data (Mar 31 - Apr 01) to live session highs of **255.92**.
-* **HATEOAS Driven**: Full RESTful maturity with a hypermedia-driven backend. Navigate through `self`, `history`, `dividends`, and `competitors` directly from the terminal sidebar.
-* **Pro UI/UX**: High-contrast, monospaced "Bloomberg Amber & Green" color palette designed for maximum readability on high-resolution displays.
-* **Spatial Architecture**: Built with Open Liberty for cloud-native performance and sub-millisecond response times.
+### 🏗 Rebuilt Dashboard Features
+* **Legacy Ticker**: Track the original **Apple II** era baseline prices from our HATEOAS history endpoint.
+* **Apple Rising Quote**: High-fidelity chart visualization in **Bloomberg Green**, showing the post-2007 pivot into the mobile and services giant we know today.
+* **ProView Interface**: A glass-morphism aesthetic designed to mimic the clarity of the **Apple Vision Pro** while maintaining the data density of a Bloomberg Pro subscription.
 
-## 🛠 Tech Stack
+## ⛓ HATEOAS Navigation (Spatial Links)
+Explore the entity through our hypermedia-driven API:
+* 📜 `/api/stocks/AAPL/history` — The "Computer Co" legacy data (1976-2007).
+* 💰 `/api/stocks/AAPL/dividends` — Modern yield and shareholder returns.
+* 🤝 `/api/stocks/AAPL/competitors` — Comparative analysis vs. MSFT, GOOGL.
 
-* **Runtime**: Open Liberty 24.0.0.3
-* **Backend**: Jakarta RESTful Web Services (JAX-RS)
-* **Frontend**: JSF 4.0 + PrimeFaces 12.0 (Jakarta Edition)
-* **Architecture**: HATEOAS (Hypermedia as the Engine of Application State)
+## 🚀 Deployment on Liberty
+Built on **Open Liberty 24.0.0.3**, providing the sub-millisecond response times required for professional-grade financial analysis.
 
-## 📸 Dashboard Preview
-
-> **AAPL:US Equity**
-> *Intraday Performance: ▲ 255.92 (+0.11%)*
-> 
-> * **[HISTORY]**: Serves 178.50 -> 180.00 trend lines.
-> * **[DIVIDENDS]**: Yield 0.45% | Last: 0.25 USD.
-> * **[COMPETITORS]**: Live peer comparison links (MSFT, GOOGL).
-
-## ⚡ Quick Start
-
-1.  **Clone the repo**:
-    ```bash
-    git clone https://github.com/LauroBeck/BloombergAppl.git
-    ```
-2.  **Run in Dev Mode**:
-    ```bash
-    mvn liberty:dev
-    ```
-3.  **Access the Terminal**:
-    Open `http://localhost:9080/index.xhtml`
+```bash
+mvn liberty:dev
+```
 
 ---
-*Built for the next generation of spatial finance.*
+*Created for the next generation of financial pioneers.*
