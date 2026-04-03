@@ -1,0 +1,19 @@
+#Thu Apr 02 20:13:21 CDT 2026
+lib/io.openliberty.cdi.4.0.internal.interfaces_1.0.111.jar=c06b81820cf959c0b1633d657fae7f4e
+dev/api/ibm/schema/ibm-managed-bean-bnd_1_0.xsd=000e5fb4e1f752ab98e76f3e43920b63
+dev/api/third-party/io.openliberty.cdi.4.0.thirdparty_1.0.111.jar=b9e0a2a740ac7002af2236abfc000af0
+lib/com.ibm.ws.cdi.weld.jakarta_1.0.111.jar=94a1e2a53573d55af15e2993a1064f53
+lib/io.openliberty.cdi.4.0.internal.weld_1.0.111.jar=396667227793db272d2cd557c5378401
+lib/features/io.openliberty.cdi-4.0.mf=55b5561b7c70f7c32364cbfc8bf75dcd
+lib/com.ibm.ws.cdi.internal.jakarta_1.0.111.jar=f06511f43e00f4ab0c2862f9a020a5ec
+lib/io.openliberty.org.jboss.classfilewriter.1.3_1.3.111.jar=29580ae9d34cc357edb874ffeb289b85
+lib/io.openliberty.org.jboss.weld5_1.0.111.jar=da1cc13b58054f86bd8ee4b7e87f1e6f
+lib/io.openliberty.org.jboss.weld5.se_1.0.111.jar=740a46c4306aba8e9bc04fb0a38f61ae
+dev/api/ibm/schema/ibm-managed-bean-bnd_1_1.xsd=9a494dab3af1ccd4f13f22cca4bd969c
+dev/spi/ibm/javadoc/io.openliberty.cdi.spi_1.1-javadoc.zip=2439b7500414a3e9f54da382013a834b
+lib/io.openliberty.cdi.4.0.internal.services.fragment_1.0.111.jar=4c7f041fa7fbf5092d595c958d2dede6
+lib/com.ibm.ws.managedobject_1.0.111.jar=f2c933a7fc7b06d02d1831b1bfb78327
+lib/io.openliberty.org.jboss.logging35_1.0.111.jar=2a4cbb07ae24cfa1601be3f56ce79ecd
+lib/com.ibm.ws.cdi.interfaces.jakarta_1.0.111.jar=935c5163d1f29279ac2256c502056e9f
+lib/com.ibm.ws.org.jboss.jdeparser.1.0.0_1.0.111.jar=f37e3c62bc8f4e660a944c5fcb5c3a99
+dev/spi/ibm/io.openliberty.cdi.spi_1.1.111.jar=1169c73fc42c845b2ddd00d1f224667d

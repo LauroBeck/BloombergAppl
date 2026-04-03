@@ -1,0 +1,16 @@
+
+ Index  Count  Time of first Occurrence    Time of last Occurrence     Exception SourceId ProbeId
+------+------+---------------------------+---------------------------+---------------------------
+     0      1    4/2/26, 20:12:20:636 CDT    4/2/26, 20:12:20:636 CDT java.io.FileNotFoundException com.ibm.ws.webcontainer.osgi.mbeans.PluginGenerator generateXML
+                                                                            - /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/usr/servers/defaultServer/logs/ffdc/ffdc_26.04.02_20.12.20.0.log
+     1      1    4/2/26, 20:12:32:032 CDT    4/2/26, 20:12:32:032 CDT java.lang.NoClassDefFoundError io.openliberty.jcache.internal-1.0.111.cl260320260309-1102 log
+                                                                            - /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/usr/servers/defaultServer/logs/ffdc/ffdc_26.04.02_20.12.32.0.log
+     2      1    4/2/26, 20:12:32:068 CDT    4/2/26, 20:12:32:068 CDT java.lang.NoClassDefFoundError com.ibm.ws.logging.osgi-1.0.111.cl260320260309-1102 log
+                                                                            - /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/usr/servers/defaultServer/logs/ffdc/ffdc_26.04.02_20.12.32.1.log
+     3     12    4/2/26, 20:18:35:429 CDT    4/2/26, 20:25:12:182 CDT jakarta.servlet.ServletException com.ibm.ws.webcontainer.filter.WebAppFilterChain.doFilter 82
+                                                                            - /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/usr/servers/defaultServer/logs/ffdc/ffdc_26.04.02_20.18.35.0.log
+     4      6    4/2/26, 20:18:35:986 CDT    4/2/26, 20:25:12:182 CDT jakarta.servlet.ServletException com.ibm.ws.webcontainer.filter.FilterInstanceWrapper.doFilter 144
+                                                                            - /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/usr/servers/defaultServer/logs/ffdc/ffdc_26.04.02_20.18.35.1.log
+     5      5    4/2/26, 20:18:36:164 CDT    4/2/26, 20:24:12:965 CDT jakarta.servlet.ServletException com.ibm.ws.webcontainer.filter.WebAppFilterManager.invokeFilters 1064
+                                                                            - /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/usr/servers/defaultServer/logs/ffdc/ffdc_26.04.02_20.18.36.0.log
+------+------+---------------------------+---------------------------+---------------------------

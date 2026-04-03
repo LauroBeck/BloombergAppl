@@ -1,0 +1,22 @@
+#Thu Apr 02 20:13:19 CDT 2026
+bin/xmlWS/tools/ws-wsimport.jar=a3e02f2b2ef656d9f7f7908fce22e592
+lib/io.openliberty.xmlWS.3.0.internal.tools_1.0.111.jar=3b546e215f1eeb96474c17fe0e7f2630
+lib/com.ibm.ws.javaee.ddmodel.ws_1.0.111.jar=09ac93c8042867a45563769c1fe88391
+lib/com.ibm.ws.jaxws.2.3.common.jakarta_1.0.111.jar=de78af9a1f012c466ac82e518d8181d6
+bin/xmlWS/wsgen=8589eca58b09422af045c9e223c98ef0
+bin/xmlWS/wsgen.bat=d392b458924656cdec6113b6af6da059
+dev/api/spec/io.openliberty.jakarta.soap.2.0_1.0.111.jar=9e333b2ac1dfdbe9264c6ad37ea4def4
+lib/com.ibm.ws.jaxws.web.jakarta_1.0.111.jar=d4dbb33d6f155c5475c7828129189183
+dev/api/spec/io.openliberty.jakarta.activation.2.0_1.0.111.jar=f19e634d1c87d11209d190589c5ac536
+dev/api/ibm/schema/ibm-ws-bnd_1_0.xsd=8299700e27300fb1958c138934044eee
+dev/api/spec/io.openliberty.jakarta.jws.3.0_1.0.111.jar=c0b798a3bd6ae938e0991b9a0841fa47
+lib/com.ibm.ws.jaxws.wsat_1.0.111.jar=3e88f994efbee6ef18c6b259d36c456c
+dev/api/spec/io.openliberty.jakarta.xmlBinding.3.0_1.0.111.jar=db9113e3459ef9239aa9f45e108c8f10
+lib/io.openliberty.com.sun.xml.messaging.saaj.2.0_1.0.111.jar=5d62dc2de97a7ef67a4afbc297e2923d
+bin/xmlWS/wsimport=da45828211092375f81e6f58e29c0947
+lib/com.ibm.ws.jaxws.webcontainer.jakarta_1.0.111.jar=7f31e2fa79a6cdc72b8d2e5c8d06404b
+dev/api/spec/io.openliberty.jakarta.xmlWS.3.0_1.0.111.jar=0004339477686601b9e331cc50ca10fd
+bin/xmlWS/tools/ws-wsgen.jar=818a9afabc9795e60f4696bee6181721
+lib/features/io.openliberty.xmlWS-4.0.mf=b62d3bf59c38d70df2aacaf1dd754ce2
+bin/xmlWS/wsimport.bat=25e0983f08123c08c4e9eec200c87185
+lib/com.ibm.ws.webservices.javaee.common.jakarta_1.0.111.jar=edecd44622318dfd56a495c6f0052880

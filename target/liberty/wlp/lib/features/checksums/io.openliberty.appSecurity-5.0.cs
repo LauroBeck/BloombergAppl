@@ -1,0 +1,21 @@
+#Thu Apr 02 20:13:20 CDT 2026
+lib/io.openliberty.security.common.internal_1.0.111.jar=3cd7ecb5b0dceb3880588bb719c17407
+lib/io.openliberty.security.sso.internal_1.0.111.jar=b1c19bf41e9edf33a25301ffb359635b
+lib/io.openliberty.security.jaspic.2.0.internal_1.0.111.jar=29c817cf05bbbfde67f7ee32f74e8325
+lib/io.openliberty.security.jakartasec.2.0.internal.cdi_1.0.111.jar=2249cc3f0df510a1a3247da3d71dba66
+dev/spi/ibm/io.openliberty.jaspic.spi_1.1.111.jar=78bc7997121272bb7d66c1d0cdd5c40e
+lib/com.ibm.ws.security.common.jsonwebkey_1.0.111.jar=5988b800fc92a25fa207f0562c7e58ea
+lib/io.openliberty.security.authentication.internal.filter_1.0.111.jar=a3d732763b56c626d971021a3d8e835f
+lib/com.ibm.ws.org.apache.commons.lang3_1.0.111.jar=26955093019281899ba9ea0e18eec82e
+lib/io.openliberty.security.javaeesec.internal.jakarta_1.0.111.jar=9bd793afc6c2c579ea01d197eefcea94
+lib/com.ibm.ws.org.apache.httpcomponents_1.0.111.jar=7feb7c4cd4bf660e6b49a51b347e9f0c
+lib/io.openliberty.org.apache.commons.logging_1.2.111.jar=b9dec21e35cf9ccce18ad37dcf6c8633
+lib/io.openliberty.security.common.jwt.internal_1.0.111.jar=ac91e2bca33ef8f14a4544e17e2b94ae
+lib/io.openliberty.security.jakartasec.3.0.internal.cdi_1.0.111.jar=fc7d4cebc7430c711c62e56372a94ef6
+lib/io.openliberty.security.jakartasec.2.0.internal_1.0.111.jar=30a812c5b8fc465b301471c4f1f547a5
+lib/io.openliberty.security.jakartasec.3.0.internal_1.0.111.jar=39daa31940d787a184555fa9e205f5ab
+lib/features/io.openliberty.appSecurity-5.0.mf=94278447d4cc0d5c266e3fd7decc26ee
+lib/io.openliberty.org.apache.commons.codec_1.16.111.jar=ba7986e96059723d1ed3fea7342e783b
+dev/spi/ibm/javadoc/io.openliberty.jaspic.spi_1.1-javadoc.zip=887e6330b9ea6905f98f2037e709dc6c
+lib/com.ibm.ws.org.jose4j_1.0.111.jar=644768a3f02dd0499973893dc2907290
+lib/io.openliberty.security.oidcclientcore.internal.jakarta_1.0.111.jar=95791ddad1832ade494504b79bd9b4f7

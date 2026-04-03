@@ -1,0 +1,22 @@
+#Thu Apr 02 20:13:24 CDT 2026
+lib/com.ibm.ws.session.jakarta_1.0.111.jar=3c824066a81089085394ef32b2914aad
+lib/com.ibm.ws.webcontainer.cors.jakarta_1.0.111.jar=0801aa38ecb600ea2b91ffc0c8a84ecf
+lib/com.ibm.ws.webserver.plugin.runtime.interfaces_1.0.111.jar=5a73d7fdfa5613971cfe9a3ae1a0a427
+lib/io.openliberty.webcontainer.servlet.6.0.internal.factories_1.0.111.jar=04a67f58a816adc2fbe9729367def0a1
+lib/features/io.openliberty.servlet.internal-6.0.mf=9e585e9e1f532bb70bbc12a7cf686d76
+lib/com.ibm.ws.webcontainer.servlet.4.0.jakarta_1.0.111.jar=67ffeaee685a4811553348dbe716c95a
+lib/com.ibm.ws.webserver.plugin.runtime.jakarta_1.0.111.jar=8b134ae4eb85cf1a15cb29923ba4c44a
+lib/com.ibm.ws.http.plugin.merge_1.0.111.jar=7e30201168a73e85d00ecd47e77627be
+lib/io.openliberty.session.6.0.internal_1.0.111.jar=12bc05d07ef04c44e96960475a6d02ee
+lib/com.ibm.ws.org.apache.commons.fileupload.jakarta_1.0.111.jar=a2e38c1724a4b65eb84edf9967dabafb
+lib/com.ibm.ws.app.manager.war.jakarta_1.0.111.jar=768fabe3fd7e365fb870d1f834d58b0b
+lib/com.ibm.ws.webserver.plugin.utility_1.0.111.jar=fefb8a7d94a996c1eda204167c8f7733
+bin/pluginUtility=e276aa11f7dd44e7528e124392068fcf
+lib/com.ibm.ws.webcontainer.servlet.3.1.jakarta_1.0.111.jar=ecd7a3de3f90bdbebe8119412f2cf433
+lib/com.ibm.ws.org.apache.commons.io_1.0.111.jar=abb22d57b491ddb271310c25b71adde6
+bin/tools/ws-webserverPluginutil.jar=4e3983b48d2d6630103afa5830311383
+lib/com.ibm.ws.webcontainer.jakarta_1.1.111.jar=04ff1476f8b209e6fa93ed0c4c116a6c
+lib/com.ibm.ws.managedobject_1.0.111.jar=f2c933a7fc7b06d02d1831b1bfb78327
+lib/io.openliberty.webcontainer.servlet.6.0.internal_1.0.111.jar=c7eb2ed01e8ff8ae256ad301792f7ed7
+bin/pluginUtility.bat=70f00eca1b91bc70f0f34394e662d34f
+lib/com.ibm.websphere.security_1.1.111.jar=9c869b3eda47b010cf2514a429491382

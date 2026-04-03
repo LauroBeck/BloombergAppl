@@ -1,0 +1,104 @@
+********************************************************************************
+product = Open Liberty 26.0.0.3 (wlp-1.0.111.cl260320260309-1102)
+wlp.install.dir = /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/
+java.home = /usr/lib/jvm/java-17-openjdk-amd64
+java.version = 17.0.18
+java.runtime = OpenJDK Runtime Environment (17.0.18+8-Ubuntu-125.10.1)
+os = Linux (6.17.0-5-generic; amd64) (en_US)
+process = 11214@laurobeck-MacBookPro9-2
+Classpath = /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/bin/tools/ws-server.jar
+Java Library path = /usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib
+********************************************************************************
+[4/2/26, 20:13:29:913 CDT] 00000001 com.ibm.ws.kernel.launch.internal.FrameworkManager           A CWWKE0001I: The server defaultServer has been launched.
+[4/2/26, 20:13:33:792 CDT] 00000001 com.ibm.ws.kernel.launch.internal.FrameworkManager           I CWWKE0002I: The kernel started after 4.777 seconds
+[4/2/26, 20:13:33:881 CDT] 00000026 com.ibm.ws.kernel.feature.internal.FeatureManager            I CWWKF0007I: Feature update started.
+[4/2/26, 20:13:38:183 CDT] 0000001a com.ibm.ws.security.ready.internal.SecurityReadyServiceImpl  I CWWKS0007I: The security service is starting...
+[4/2/26, 20:13:38:928 CDT] 0000001e com.ibm.ws.app.manager.internal.monitor.DropinMonitor        A CWWKZ0058I: Monitoring dropins for applications.
+[4/2/26, 20:13:39:744 CDT] 0000001d com.ibm.ws.cache.ServerCache                                 I DYNA1001I: WebSphere Dynamic Cache instance named baseCache initialized successfully.
+[4/2/26, 20:13:39:752 CDT] 0000001d com.ibm.ws.cache.ServerCache                                 I DYNA1071I: The cache provider default is being used.
+[4/2/26, 20:13:39:753 CDT] 0000001d com.ibm.ws.cache.CacheServiceImpl                            I DYNA1056I: Dynamic Cache (object cache) initialized successfully.
+[4/2/26, 20:13:40:371 CDT] 0000001d org.jboss.weld.Version                                       I WELD-000900: 5.1.1 (SP2)
+[4/2/26, 20:13:44:883 CDT] 00000022 com.ibm.ws.ssl.config.WSKeyStore                             A CWPKI0820A: The default keystore has been created using the 'keystore_password' environment variable.
+[4/2/26, 20:13:44:911 CDT] 00000022 com.ibm.ws.ssl.config.WSKeyStore                             I CWPKI0802I: Creating the SSL certificate. This may take a few seconds.
+[4/2/26, 20:13:46:179 CDT] 0000001a com.ibm.ws.sib.utils.ras.SibMessage                          I  CWSIS1553I: The minimum reserved size in the configuration information of the permanent store file is 20,971,520 bytes. The maximum size is 209,715,200 bytes.
+[4/2/26, 20:13:46:255 CDT] 0000001a com.ibm.ws.sib.utils.ras.SibMessage                          I  CWSIS1557I: The minimum reserved size in the configuration information of the temporary store file is 20,971,520 bytes. The maximum size is 209,715,200 bytes.
+[4/2/26, 20:13:47:352 CDT] 0000001a com.ibm.ws.sib.utils.ras.SibMessage                          I  CWSID0108I: JMS server has started.  
+[4/2/26, 20:13:47:378 CDT] 0000002b com.ibm.ws.security.token.ltpa.LTPAKeyInfoManager            I CWWKS4103I: Creating the LTPA keys. This may take a few seconds.
+[4/2/26, 20:13:47:500 CDT] 0000001a ibm.ws.security.authentication.internal.jaas.JAASServiceImpl I CWWKS1123I: The collective authentication plugin with class name NullCollectiveAuthenticationPlugin has been activated. 
+[4/2/26, 20:13:47:639 CDT] 00000022 com.ibm.ws.ssl.config.WSKeyStore                             A CWPKI0803A: SSL certificate created in 2.727 seconds. SSL key file: /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/usr/servers/defaultServer/resources/security/key.p12
+[4/2/26, 20:13:47:648 CDT] 00000022 com.ibm.ws.ssl.config.WSKeyStore                             I Successfully loaded default keystore: /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/usr/servers/defaultServer/resources/security/key.p12 of type: PKCS12
+[4/2/26, 20:13:47:939 CDT] 0000002b com.ibm.ws.security.token.ltpa.LTPAKeyInfoManager            A CWWKS4104A: LTPA keys created in 0.561 seconds. LTPA key file: /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/usr/servers/defaultServer/resources/security/ltpa.keys
+[4/2/26, 20:13:47:954 CDT] 0000002b com.ibm.ws.security.token.ltpa.internal.LTPAKeyCreateTask    I CWWKS4105I: LTPA configuration is ready after 0.580 seconds.
+[4/2/26, 20:13:48:080 CDT] 0000001a com.ibm.ws.security.jaspi.AuthConfigFactoryWrapper           I CWWKS1655I: The default Java Authentication SPI for Containers (JASPIC) AuthConfigFactory class com.ibm.ws.security.jaspi.ProviderRegistry is being used because the Java security property authconfigprovider.factory is not set. 
+[4/2/26, 20:13:48:182 CDT] 0000001b xf.cxf.core.3.2.jakarta:1.0.111.cl260320260309-1102(id=289)] I Aries Blueprint packages not available. So namespaces will not be registered
+[4/2/26, 20:13:48:353 CDT] 00000022 org.apache.cxf.ext.logging.osgi.Activator                    I CXF message logging feature disabled
+[4/2/26, 20:13:49:104 CDT] 00000028 com.ibm.ws.app.manager.AppMessageHelper                      I CWWKZ0018I: Starting application bloomberg-hateoas-1.0-SNAPSHOT.
+[4/2/26, 20:13:49:106 CDT] 00000028 bm.ws.app.manager.war.internal.WARDeployedAppInfoFactoryImpl I CWWKZ0134I: The bloomberg-hateoas-1.0-SNAPSHOT application is using the loose application definition at the /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/usr/servers/defaultServer/apps/bloomberg-hateoas-1.0-SNAPSHOT.war.xml location.
+[4/2/26, 20:13:51:228 CDT] 00000028 org.jboss.weld.Event                                         I WELD-000411: Observer method [BackedAnnotatedMethod] org.apache.myfaces.config.annotation.CdiAnnotationProviderExtension.processAnnotatedType(@Observes ProcessAnnotatedType<T>) receives events for all annotated types. Consider restricting events using @WithAnnotations or a generic type with bounds.
+[4/2/26, 20:13:51:368 CDT] 00000028 org.hibernate.validator.internal.util.Version                I HV000001: Hibernate Validator 7.0.4.Final
+[4/2/26, 20:13:52:659 CDT] 00000028 com.ibm.ws.session.WASSessionCore                            I SESN8501I: The session manager did not find a persistent storage location; HttpSession objects will be stored in the local application server's memory.
+[4/2/26, 20:13:52:675 CDT] 00000028 com.ibm.ws.webcontainer.osgi.webapp.WebGroup                 I SRVE0169I: Loading Web Module: bloomberg-hateoas-1.0-SNAPSHOT.
+[4/2/26, 20:13:52:678 CDT] 00000028 com.ibm.ws.webcontainer                                      I SRVE0250I: Web Module bloomberg-hateoas-1.0-SNAPSHOT has been bound to default_host.
+[4/2/26, 20:13:52:680 CDT] 00000028 com.ibm.ws.http.internal.VirtualHostImpl                     A CWWKT0016I: Web application available (default_host): http://192.168.0.145:9080/
+[4/2/26, 20:13:52:712 CDT] 0000002b com.ibm.ws.session.WASSessionCore                            I SESN0176I: A new session context will be created for application key default_host/
+[4/2/26, 20:13:52:725 CDT] 0000002b com.ibm.ws.util                                              I SESN0172I: The session manager is using the Java default SecureRandom implementation for session ID generation.
+[4/2/26, 20:13:52:812 CDT] 0000002b com.ibm.ws.cache.CacheServiceImpl                            I DYNA1056I: Dynamic Cache (object cache) initialized successfully.
+[4/2/26, 20:13:53:670 CDT] 0000002b org.apache.myfaces.webapp.MyFacesContainerInitializer        I Using io.openliberty.faces40.internal.ee.WASMyFacesContainerInitializer
+[4/2/26, 20:13:53:681 CDT] 0000002b org.apache.myfaces.webapp.MyFacesContainerInitializer        I Added FacesServlet with mappings=[/faces/*, *.jsf, *.faces, *.xhtml]
+[4/2/26, 20:13:53:682 CDT] 0000002b enliberty.faces40.internal.ee.WASMyFacesContainerInitializer I Added StartupServletContextListener to the servlet context
+[4/2/26, 20:13:53:933 CDT] 0000002b org.apache.myfaces.config.DefaultFacesConfigurationProvider  I Found jakarta.faces.application.ApplicationFactory factory implementation: io.openliberty.faces40.internal.config.WASApplicationFactoryImpl
+[4/2/26, 20:13:54:328 CDT] 0000002b org.apache.myfaces.util.ExternalSpecifications               I MyFaces Core CDI support enabled
+[4/2/26, 20:13:54:355 CDT] 0000002b org.apache.myfaces.util.ExternalSpecifications               I MyFaces Core Bean Validation support enabled
+[4/2/26, 20:13:54:516 CDT] 0000002b org.apache.myfaces.application.ApplicationImpl               I Couldn't discover the current project stage, using Production
+[4/2/26, 20:13:54:545 CDT] 0000002b org.primefaces.webapp.PostConstructApplicationEventListener  I Running on PrimeFaces 12.0.0
+[4/2/26, 20:13:54:554 CDT] 0000002b org.apache.myfaces.view.facelets.ViewPoolProcessor           I org.apache.myfaces.CACHE_EL_EXPRESSIONS web config parameter is set to "noCache". To enable view pooling this param must be set to "alwaysRecompile". View Pooling disabled.
+[4/2/26, 20:13:54:564 CDT] 0000002b org.apache.myfaces.webapp.FacesInitializerImpl               I MyFaces Core has started, it took [840] ms.
+[4/2/26, 20:13:54:567 CDT] 0000002b com.ibm.ws.app.manager.AppMessageHelper                      A CWWKZ0001I: Application bloomberg-hateoas-1.0-SNAPSHOT started in 5.462 seconds.
+[4/2/26, 20:13:54:656 CDT] 00000026 com.ibm.ws.tcpchannel.internal.TCPPort                       E CWWKO0221E: TCP Channel defaultHttpEndpoint initialization did not succeed.  The socket bind did not succeed for host * and port 9080.  The port might already be in use.  Exception Message: Address already in use
+[4/2/26, 20:13:54:664 CDT] 00000026 com.ibm.ws.tcpchannel.internal.TCPChannel                    I CWWKO0220I: TCP Channel defaultHttpEndpoint has stopped listening for requests on host * port 9080.
+[4/2/26, 20:13:54:665 CDT] 00000026 com.ibm.ws.http.internal.VirtualHostImpl                     A CWWKT0028I: Web application moved (default_host): https://192.168.0.145:9443/
+[4/2/26, 20:13:54:668 CDT] 00000026 com.ibm.ws.tcpchannel.internal.TCPPort                       E CWWKO0221E: TCP Channel wasJmsEndpoint498 initialization did not succeed.  The socket bind did not succeed for host localhost and port 7276.  The port might already be in use.  Exception Message: Address already in use
+[4/2/26, 20:13:54:673 CDT] 00000026 com.ibm.ws.tcpchannel.internal.TCPChannel                    I CWWKO0220I: TCP Channel wasJmsEndpoint498 has stopped listening for requests on host localhost port 7276.
+[4/2/26, 20:13:54:678 CDT] 00000026 com.ibm.ws.tcpchannel.internal.TCPPort                       E CWWKO0221E: TCP Channel defaultHttpEndpoint-ssl initialization did not succeed.  The socket bind did not succeed for host * and port 9443.  The port might already be in use.  Exception Message: Address already in use
+[4/2/26, 20:13:54:679 CDT] 00000026 com.ibm.ws.tcpchannel.internal.TCPChannel                    I CWWKO0220I: TCP Channel defaultHttpEndpoint-ssl has stopped listening for requests on host * port 9443.
+[4/2/26, 20:13:54:681 CDT] 00000026 com.ibm.ws.http.internal.VirtualHostImpl                     A CWWKT0017I: Web application removed (default_host): https://192.168.0.145:9443/
+[4/2/26, 20:13:54:684 CDT] 00000026 com.ibm.ws.tcpchannel.internal.TCPPort                       E CWWKO0221E: TCP Channel wasJmsEndpoint498-ssl initialization did not succeed.  The socket bind did not succeed for host localhost and port 7286.  The port might already be in use.  Exception Message: Address already in use
+[4/2/26, 20:13:54:685 CDT] 00000026 com.ibm.ws.tcpchannel.internal.TCPChannel                    I CWWKO0220I: TCP Channel wasJmsEndpoint498-ssl has stopped listening for requests on host localhost port 7286.
+[4/2/26, 20:13:54:767 CDT] 00000026 com.ibm.ws.kernel.feature.internal.FeatureManager            A CWWKF0012I: The server installed the following features: [appAuthentication-3.0, appAuthorization-2.1, appClientSupport-2.0, appSecurity-5.0, batch-2.1, beanValidation-3.0, cdi-4.0, concurrent-3.0, connectors-2.1, distributedMap-1.0, enterpriseBeans-4.0, enterpriseBeansHome-4.0, enterpriseBeansLite-4.0, enterpriseBeansPersistentTimer-4.0, enterpriseBeansRemote-4.0, expressionLanguage-5.0, faces-4.0, jakartaee-10.0, jdbc-4.2, jndi-1.0, jsonb-3.0, jsonp-2.1, mail-2.1, managedBeans-2.0, mdb-4.0, messaging-3.1, messagingClient-3.0, messagingSecurity-3.0, messagingServer-3.0, pages-3.1, persistence-3.1, persistenceContainer-3.1, restfulWS-3.1, restfulWSClient-3.1, servlet-6.0, ssl-1.0, transportSecurity-1.0, webProfile-10.0, websocket-2.1, xmlBinding-4.0, xmlWS-4.0].
+[4/2/26, 20:13:54:768 CDT] 00000026 com.ibm.ws.kernel.feature.internal.FeatureManager            I CWWKF0008I: Feature update completed in 20.980 seconds.
+[4/2/26, 20:13:54:769 CDT] 00000026 com.ibm.ws.kernel.feature.internal.FeatureManager            A CWWKF0011I: The defaultServer server is ready to run a smarter planet. The defaultServer server started in 25.755 seconds.
+[4/2/26, 20:13:55:090 CDT] 0000002b org.jboss.resteasy.resteasy_jaxrs.i18n                       I RESTEASY002225: Deploying jakarta.ws.rs.core.Application: class io.openliberty.guides.bloomberg.BloombergApp$Proxy$_$$_WeldClientProxy
+[4/2/26, 20:13:55:158 CDT] 0000002b com.ibm.ws.webcontainer.servlet                              I SRVE0242I: [bloomberg-hateoas-1.0-SNAPSHOT] [/] [io.openliberty.guides.bloomberg.BloombergApp]: Initialization successful.
+[4/2/26, 20:13:57:203 CDT] 0000002a com.ibm.ws.webcontainer.servlet                              I SRVE0253I: [bloomberg-hateoas-1.0-SNAPSHOT] [/] [io.openliberty.guides.bloomberg.BloombergApp]: Destroy successful.
+[4/2/26, 20:13:57:243 CDT] 0000002a com.ibm.ws.app.manager.AppMessageHelper                      A CWWKZ0009I: The application bloomberg-hateoas-1.0-SNAPSHOT has stopped successfully.
+[4/2/26, 20:13:57:253 CDT] 0000002a com.ibm.ws.app.manager.AppMessageHelper                      I CWWKZ0018I: Starting application bloomberg-hateoas-1.0-SNAPSHOT.
+[4/2/26, 20:13:57:253 CDT] 0000002a bm.ws.app.manager.war.internal.WARDeployedAppInfoFactoryImpl I CWWKZ0134I: The bloomberg-hateoas-1.0-SNAPSHOT application is using the loose application definition at the /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/usr/servers/defaultServer/apps/bloomberg-hateoas-1.0-SNAPSHOT.war.xml location.
+[4/2/26, 20:13:58:262 CDT] 0000002a org.jboss.weld.Event                                         I WELD-000411: Observer method [BackedAnnotatedMethod] org.apache.myfaces.config.annotation.CdiAnnotationProviderExtension.processAnnotatedType(@Observes ProcessAnnotatedType<T>) receives events for all annotated types. Consider restricting events using @WithAnnotations or a generic type with bounds.
+[4/2/26, 20:13:58:363 CDT] 00000027 .ibm.ws.transport.iiop.server.security.CSIv2SubsystemFactory E CWWKS9660E: The orb element with the defaultOrb id attribute requires a user registry but no user registry became available within 10 seconds. As a result, no application will start. Ensure that you have configured an appropriate user registry in the server.xml file. For environments that use ORB-based components such as EJB applications, defining a user registry is required. If these components are not in use, this message can be safely ignored.
+[4/2/26, 20:13:59:612 CDT] 0000002a com.ibm.ws.webcontainer.osgi.webapp.WebGroup                 I SRVE0169I: Loading Web Module: bloomberg-hateoas-1.0-SNAPSHOT.
+[4/2/26, 20:13:59:613 CDT] 0000002a com.ibm.ws.webcontainer                                      I SRVE0250I: Web Module bloomberg-hateoas-1.0-SNAPSHOT has been bound to default_host.
+[4/2/26, 20:13:59:614 CDT] 0000004e com.ibm.ws.session.WASSessionCore                            I SESN0176I: A new session context will be created for application key default_host/
+[4/2/26, 20:13:59:616 CDT] 0000004e com.ibm.ws.util                                              I SESN0172I: The session manager is using the Java default SecureRandom implementation for session ID generation.
+[4/2/26, 20:14:00:494 CDT] 0000004e org.apache.myfaces.webapp.MyFacesContainerInitializer        I Using io.openliberty.faces40.internal.ee.WASMyFacesContainerInitializer
+[4/2/26, 20:14:00:496 CDT] 0000004e org.apache.myfaces.webapp.MyFacesContainerInitializer        I Added FacesServlet with mappings=[/faces/*, *.jsf, *.faces, *.xhtml]
+[4/2/26, 20:14:00:496 CDT] 0000004e enliberty.faces40.internal.ee.WASMyFacesContainerInitializer I Added StartupServletContextListener to the servlet context
+[4/2/26, 20:14:00:576 CDT] 0000004e org.apache.myfaces.config.DefaultFacesConfigurationProvider  I Found jakarta.faces.application.ApplicationFactory factory implementation: io.openliberty.faces40.internal.config.WASApplicationFactoryImpl
+[4/2/26, 20:14:01:014 CDT] 0000004e org.apache.myfaces.application.ApplicationImpl               I Couldn't discover the current project stage, using Production
+[4/2/26, 20:14:01:020 CDT] 0000004e org.primefaces.webapp.PostConstructApplicationEventListener  I Running on PrimeFaces 12.0.0
+[4/2/26, 20:14:01:022 CDT] 0000004e org.apache.myfaces.view.facelets.ViewPoolProcessor           I org.apache.myfaces.CACHE_EL_EXPRESSIONS web config parameter is set to "noCache". To enable view pooling this param must be set to "alwaysRecompile". View Pooling disabled.
+[4/2/26, 20:14:01:023 CDT] 0000004e org.apache.myfaces.webapp.FacesInitializerImpl               I MyFaces Core has started, it took [519] ms.
+[4/2/26, 20:14:01:025 CDT] 0000004e com.ibm.ws.app.manager.AppMessageHelper                      A CWWKZ0003I: The application bloomberg-hateoas-1.0-SNAPSHOT updated in 3.772 seconds.
+[4/2/26, 20:14:01:148 CDT] 0000004e org.jboss.resteasy.resteasy_jaxrs.i18n                       I RESTEASY002225: Deploying jakarta.ws.rs.core.Application: class io.openliberty.guides.bloomberg.BloombergApp$Proxy$_$$_WeldClientProxy
+[4/2/26, 20:14:01:154 CDT] 0000004e com.ibm.ws.webcontainer.servlet                              I SRVE0242I: [bloomberg-hateoas-1.0-SNAPSHOT] [/] [io.openliberty.guides.bloomberg.BloombergApp]: Initialization successful.
+[4/2/26, 20:14:03:022 CDT] 0000002c com.ibm.ws.webcontainer.osgi.mbeans.PluginGenerator          I SRVE9103I: A configuration file for a web server plugin was automatically generated for this server at /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/usr/servers/defaultServer/logs/state/plugin-cfg.xml.
+[4/2/26, 20:14:03:222 CDT] 00000026 com.ibm.ws.webcontainer.osgi.mbeans.PluginGenerator          I SRVE9103I: A configuration file for a web server plugin was automatically generated for this server at /home/laurobeck/bloomberg-hateoas/target/liberty/wlp/usr/servers/defaultServer/logs/state/plugin-cfg.xml.
+[4/2/26, 20:18:07:239 CDT] 00000016 com.ibm.ws.kernel.launch.internal.FrameworkManager           A CWWKE0085I: The server defaultServer is stopping because the JVM is exiting.
+[4/2/26, 20:18:07:245 CDT] 000000c4 com.ibm.ws.runtime.update.internal.RuntimeUpdateManagerImpl  A CWWKE1100I: Waiting for up to 30 seconds for the server to quiesce.
+[4/2/26, 20:18:08:288 CDT] 000000c4 com.ibm.ws.runtime.update.internal.RuntimeUpdateManagerImpl  I CWWKE1101I: Server quiesce complete.
+[4/2/26, 20:18:08:417 CDT] 000000b9 com.ibm.ws.app.manager.AppMessageHelper                      A CWWKZ0009I: The application bloomberg-hateoas-1.0-SNAPSHOT has stopped successfully.
+[4/2/26, 20:18:08:918 CDT] 00000017 com.ibm.ws.kernel.launch.internal.ServerCommandListener      A CWWKE0055I: Server shutdown requested on Thursday, April 2, 2026 at 8:18 PM. The server defaultServer is shutting down.
+[4/2/26, 20:18:09:144 CDT] 000000c4 ibm.ws.security.authentication.internal.jaas.JAASServiceImpl I CWWKS1124I: The collective authentication plugin with class name NullCollectiveAuthenticationPlugin has been deactivated. 
+[4/2/26, 20:18:09:151 CDT] 000000c4 com.ibm.ws.security.ready.internal.SecurityReadyServiceImpl  I CWWKS0009I: The security service has stopped.
+[4/2/26, 20:18:09:338 CDT] 000000c4 com.ibm.ws.sib.utils.ras.SibMessage                          I  CWSIS1589I: The file store has stopped successfully.
+[4/2/26, 20:18:09:685 CDT] 000000c4 com.ibm.ws.sib.utils.ras.SibMessage                          I  CWSID0121I: JMS server stopped.  
+[4/2/26, 20:18:10:378 CDT] 00000001 com.ibm.ws.kernel.launch.internal.FrameworkManager           A CWWKE0036I: The server defaultServer stopped after 4 minutes, 41.364 seconds.

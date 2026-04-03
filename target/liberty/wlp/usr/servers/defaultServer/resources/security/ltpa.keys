@@ -1,0 +1,8 @@
+#Thu Apr 02 20:13:47 CDT 2026
+com.ibm.websphere.ltpa.version=1.0
+com.ibm.websphere.ltpa.3DESKey=B+OQxyYgw3BnlZb+Fq+GQy/bpf+CUmmP3/cGjIn+mR4\=
+com.ibm.websphere.ltpa.PrivateKey=zJOQSFLB+zfJTfTSr4DkKRDCpleai8WDRE0gHpW8ddJoH14aXKtsgDRT3cZ+HLyMTFTuuyj8UK8wN+z+BzoOBQQmiqJ3VEEaApkjrrcNpJ37pxxlamjrHKDdRbp9gJeaVf33soPE1e9+L5Sx9TpNh6e47E5A3IV9TtC5sFJ1vKhwfSQkGDDA5EZsuYfbVa6xSsT+rwyYTvs+wAhzgOQbe6Ez80xC43HYfmZjS7znT8MikmoSqSJ3btkzQt1F5xvopr2XYQgO8i7yims2i2lKaRAFdWtedGfrRUhpdqY9VLgijwrj+j/8K2vFDmMKjSub+u+O0l/cZBn0FL+dZJqWUZCVKwh1aQRv6MdaKhp3RG8\=
+com.ibm.websphere.CreationHost=localhost
+com.ibm.websphere.ltpa.Realm=defaultRealm
+com.ibm.websphere.ltpa.PublicKey=AJWcv/z1znejoeQDdDWaSFeDBViyY4QWdidCjIgN/wTJv20zKOHekZlESqE3pTY6JgezHN2gRa0L/h/j7ESxQcq37Dww02E0UnnwYlOXXNrhogs+xVoBLhSXE2/HENWZGkFOwJTVKN/QlMqaFoVCtf5/M5EFYdDMFVutb4uL3UvRAQAB
+com.ibm.websphere.CreationDate=Thu Apr 02 20\:13\:47 CDT 2026
